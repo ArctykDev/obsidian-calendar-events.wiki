@@ -36,7 +36,8 @@ The main calendar panel shows a grouped view of upcoming events by day.
 
 The settings page is where you add calendars, validate feed URLs, and adjust display options.
 
-![Calendar Events Settings](src/assets/obsidian-calendar-events-settings.png)
+<img width="600" alt="Calendar-Events-Settings-Overview" src="https://github.com/user-attachments/assets/054a7d31-e519-4d9f-bfb9-fd938b7518d6" />
+
 
 *Figure 2: The Calendar Events settings screen for configuring sources, date ranges, and display preferences.*
 
@@ -67,6 +68,10 @@ The settings page is where you add calendars, validate feed URLs, and adjust dis
 
 Open the plugin settings and click Add calendar.
 
+<img width="600" alt="Calendar-Events-Add-Calendar" src="https://github.com/user-attachments/assets/1408d937-95dd-4ea0-9474-56e90cfe09a1" />
+
+*Figure 3: Adding a new calendar source in the plugin settings.*
+
 Fill in:
 
 - Calendar name
@@ -79,10 +84,6 @@ For example:
 - Name: Work Calendar
 - URL: https://example.com/work-calendar.ics
 - Color: Blue
-
-![Calendar Events Settings](src/assets/obsidian-calendar-events-settings.png)
-
-*Figure 3: Adding a new calendar source in the plugin settings.*
 
 ---
 
@@ -104,6 +105,10 @@ If the test fails, check that:
 ### 3. Set the date range
 
 Use the date settings to determine how many days before and after today should be visible.
+
+<img width="600" alt="Calendar-Events-Date-Range" src="https://github.com/user-attachments/assets/bae11a05-2004-41a3-9c3a-a8daf1545185" />
+
+*Figure 4: Set the date range.*
 
 Typical values:
 
@@ -130,6 +135,10 @@ These options help keep the calendar panel clean and focused on the information 
 
 If you want the plugin to refresh automatically, set a value in minutes.
 
+<img width="600" alt="Calendar-Events-Auto-Refresh" src="https://github.com/user-attachments/assets/09483044-4012-47a1-b73e-95ea55f6ea16" />
+
+*Figure 5: Enable auto-refresh.*
+
 For example:
 
 - `5` minutes for a busy schedule
@@ -151,6 +160,7 @@ To use it:
 
 <img width="400" alt="Calendar-Events-Add-Note" src="https://github.com/user-attachments/assets/13053475-820e-4cd3-b954-f72655064d5c" />
 
+*Figure 6: Configure add events to daily notes settings.*
 
 This is useful for journaling, planning, and keeping event context close to your notes.
 
