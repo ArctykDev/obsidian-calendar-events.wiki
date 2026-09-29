@@ -114,7 +114,7 @@ This creates a simple, readable weekly view.
 
 ---
 
-### 4. Choose sorting and display behavior
+### 4. Choose sorting and display behaviour
 
 You can configure:
 
@@ -144,9 +144,13 @@ Calendar Events supports placing events into your daily note.
 
 To use it:
 
-1. Enable Add events under heading
-2. Set the heading name
-3. Use the command to insert today’s events into the active note
+1. Enable Add events under heading from the plugin settings
+2. Set the heading name (default is **Calendar Events**)
+3. Close plugin settings and hover over an event card
+4. Click the add icon '(+)' to insert today’s events into the active note
+
+<img width="400" alt="Calendar-Events-Add-Note" src="https://github.com/user-attachments/assets/13053475-820e-4cd3-b954-f72655064d5c" />
+
 
 This is useful for journaling, planning, and keeping event context close to your notes.
 
